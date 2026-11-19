@@ -1,35 +1,93 @@
-Privacy Policy for PhotoCalorie
+# Privacy Policy for PhotoCalorie (SnapCal)
 
-Welcome to PhotoCalorie. We understand that privacy is important to our users, especially when it comes to health and fitness data. This Privacy Policy outlines how we collect, use, and protect your information when you use our app.
+Last updated: 19 November 2026
 
-1. Information We Collect
+This policy covers the PhotoCalorie app on iOS and the SnapCal - AI Calorie Counter app on Android (together, "the app"). It explains what information the app collects, how it is used and shared, how long it is kept, and how you can delete it.
 
-a. Personal Information: When you use PhotoCalorie, we may collect personal information that you provide, such as your name, email address, and age.
+## 1. Information we collect
 
-b. Health and Fitness Data: PhotoCalorie uses HealthKit to access data related to your calorie burn and daily calorie needs. This data is crucial for providing personalized fitness and health recommendations.
+**Information you enter.** Your profile (age, sex, height, weight, activity level and goal), the meals you log, water intake, weigh-ins, workouts and favourites.
 
-2. How We Use Your Information
+**Photos, descriptions and voice.** When you log a meal by photo, text or voice, or scan a body composition printout, that photo, text or recording is sent for analysis. Barcodes are looked up in the public Open Food Facts database.
 
-a. To Provide Services: We use your information to provide and improve our services, including tracking your calorie intake and expenditure, and offering personalized health and fitness advice.
+**Coach questions.** The questions you ask the AI coach.
 
-b. For Research and Development: We may use your data to improve PhotoCalorie, understand user preferences, and develop new features.
+**Health data.**
+- On iOS, with your permission, the app reads active energy burned, height and weight from Apple Health. It writes weight and body fat to Apple Health when you ask it to.
+- On Android, with your permission, the app reads active calories burned, height and weight from Health Connect. It writes weight and body fat to Health Connect when you ask it to.
+- Health data is used only to show your progress and calculate your calorie goal. It is never used for advertising or sold.
 
-3. Sharing Your Information
+**Account information.** Signing in is optional. If you sign in with Apple or Google, we receive your name, email address and an account user ID.
 
-We do not share your personal information with third parties except as required by law or as necessary to provide our services (e.g., to support technical operations).
+**Purchases.** Your subscription status and purchase history, received from the App Store or Google Play.
 
-4. Data Protection
+**Usage and device data.** App interactions and device or advertising identifiers.
 
-We take the security of your data seriously and implement appropriate measures to protect your information from unauthorized access, disclosure, alteration, or destruction.
+## 2. How we use your information
 
-5. Your Rights
+We use your information to:
+- estimate calories and nutrients;
+- answer your coach questions;
+- calculate your daily goals and show your progress;
+- manage your subscription;
+- understand how the app is used;
+- measure our advertising.
 
-You have the right to access, correct, or delete your personal data. You can manage your HealthKit data through your device's settings.
+## 3. Who we share it with
 
-6. Changes to This Privacy Policy
+We do not sell your personal information. We share it only with these service providers, and only for the purposes below:
 
-We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
+- **OpenAI** analyses meal photos, descriptions, voice recordings, body composition printouts and coach questions. To personalise the answers, your profile (age, sex, height, weight and goal) is sent with coach questions and workout estimates.
+- **RevenueCat** manages subscriptions.
+- **Google Firebase** provides optional sign-in and anonymous app analytics.
+- **Meta (Facebook SDK)**, **AppsFlyer** and **Google Ads** (through Firebase) measure the results of our advertising. They receive app events, including purchases, and device or advertising identifiers.
+- **Open Food Facts** receives scanned barcodes.
 
-7. Contact Us
+We may also disclose information when the law requires it.
 
-If you have any questions about this Privacy Policy, please contact us at [napyonsen@gmail.com].
+## 4. Where your data is stored
+
+Your meals, weights, workouts, settings and other logs are stored on your device:
+- On iOS, they are also kept in your own private iCloud storage, so they come back when you reinstall or change phones.
+- On Android, they are kept in your device's Google backup if you have backups turned on.
+
+We do not keep them on our own servers.
+
+## 5. Data retention
+
+- **Data on your device and in your iCloud or Google backup** stays there until you delete it, clear the app's data or uninstall the app. You can also remove the app's backup from your iCloud or Google account settings.
+- **Photos, descriptions, voice recordings and coach questions sent to OpenAI** are not used to train its models. OpenAI keeps them for up to 30 days to detect abuse, and then deletes them.
+- **Your sign-in account** (name, email address and user ID) is kept until you delete your account. It is then deleted right away.
+- **Subscription and purchase records** are kept by RevenueCat, Apple and Google for as long as they are needed for billing, tax and legal purposes.
+- **Analytics and advertising measurement data** is kept by Firebase, Meta and AppsFlyer for their standard retention periods, after which it is deleted or anonymised. For Firebase Analytics, this is at most 14 months.
+- **Emails you send us** are kept only for as long as needed to answer you.
+
+## 6. Deleting your data
+
+To delete your account, open the app, go to Settings > Account and tap Delete Account. Alternatively, email us from the address you signed in with. See [how to delete your account](https://github.com/napyonsen/boringstuff/blob/main/snapcal-delete-account.md) for details.
+
+To delete your logs, delete the app and its iCloud or Google backup.
+
+Deleting your account does not cancel your subscription. Cancel it in the App Store or Google Play.
+
+## 7. Data protection
+
+All data the app sends is encrypted in transit (HTTPS). Data on your device is protected by your device's own security.
+
+## 8. Children
+
+The app is meant for adults and is not directed at children under 13. We do not knowingly collect information from children.
+
+## 9. Your rights
+
+You can access, correct or delete your information at any time in the app, as described above.
+- On iOS, you can manage Apple Health permissions in the Health app.
+- On Android, you can manage Health Connect permissions in Health Connect settings.
+
+## 10. Changes to this policy
+
+We may update this policy from time to time. The new version will be posted on this page with a new "Last updated" date.
+
+## 11. Contact us
+
+If you have any questions about this policy, email us at [napyonsen@gmail.com](mailto:napyonsen@gmail.com).
