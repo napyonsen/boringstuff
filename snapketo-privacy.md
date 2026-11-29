@@ -6,13 +6,13 @@ This policy covers the SnapKeto app on iOS ("the app"). It explains what informa
 
 ## 1. Information we collect
 
-**Information you enter.** Your profile (age, sex, height, weight, activity level, goal, daily net carb limit and any foods you avoid), the meals you log, water intake, weigh-ins, workouts and favourites.
+**Information you enter.** Your profile (age, sex, height, weight, activity level, goal, daily net carb limit and any foods you avoid), the meals you log, water intake, weigh-ins and favourites.
 
-**Photos, descriptions and voice.** When you log a meal by photo, text or voice, or scan a body composition printout, that photo, text or recording is sent for analysis. Barcodes are looked up in the public Open Food Facts database.
+**Photos, descriptions and voice.** When you log a meal by photo, text or voice, that photo, text or recording is sent for analysis. Barcodes are looked up in the public Open Food Facts database.
 
 **Coach questions.** The questions you ask the AI coach.
 
-**Health data.** With your permission, the app reads active energy burned, height, weight, date of birth and sex from Apple Health. It writes weight, height and body composition values to Apple Health when you ask it to. Health data is used only to show your progress and calculate your daily goals. It is never used for advertising or sold.
+**Health data.** With your permission, the app reads active energy burned, height, weight, date of birth and sex from Apple Health. It does not write anything to Apple Health. Health data is used only to show your progress and calculate your daily goals. It is never used for advertising or sold.
 
 **Account information.** Signing in is optional. If you sign in with Apple or Google, we receive your name, email address and an account user ID.
 
@@ -34,7 +34,7 @@ We use your information to:
 
 We do not sell your personal information. We share it only with these service providers, and only for the purposes below:
 
-- **OpenAI** analyses meal photos, descriptions, voice recordings, body composition printouts and coach questions. To personalise the answers, your profile (age, sex, height, weight, goal and net carb limit) and a summary of your recent logs are sent with coach questions and workout estimates.
+- **OpenAI** analyses meal photos, descriptions, voice recordings and coach questions. To personalise the answers, your profile (age, sex, height, weight, goal and net carb limit) and a summary of your recent logs are sent with coach questions.
 - **RevenueCat** manages subscriptions.
 - **Google Firebase** provides optional sign-in, app verification and anonymous app analytics.
 - **AppsFlyer** and **Google Ads** (through Firebase) measure the results of our advertising. They receive app events, including purchases, and device or advertising identifiers.
@@ -44,7 +44,7 @@ We may also disclose information when the law requires it.
 
 ## 4. Where your data is stored
 
-Your meals, weights, workouts, settings and other logs are stored on your device. They are also kept in your own private iCloud storage, so they come back when you reinstall or change phones.
+Your meals, weights, settings and other logs are stored on your device. They are also kept in your own private iCloud storage, so they come back when you reinstall or change phones.
 
 We do not keep them on our own servers.
 
