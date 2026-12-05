@@ -1,6 +1,6 @@
 # Privacy Policy for PhotoCalorie (SnapCal)
 
-Last updated: 19 November 2026
+Last updated: 5 December 2026
 
 This policy covers the PhotoCalorie app on iOS and the SnapCal - AI Calorie Counter app on Android (together, "the app"). It explains what information the app collects, how it is used and shared, how long it is kept, and how you can delete it.
 
@@ -37,11 +37,13 @@ We use your information to:
 
 We do not sell your personal information. We share it only with these service providers, and only for the purposes below:
 
-- **OpenAI** analyses meal photos, descriptions, voice recordings, body composition printouts and coach questions. To personalise the answers, your profile (age, sex, height, weight and goal) is sent with coach questions and workout estimates.
+- **OpenAI**, a third-party AI service, analyses meal photos, descriptions, voice recordings, body composition printouts and coach questions. To personalise the answers, your profile (age, sex, height, weight and goal) is sent with coach questions, day summaries and workout estimates, and coach questions and day summaries also include the meals and weigh-ins you logged. On iOS, the app asks for your permission before it sends anything to OpenAI, and nothing is sent until you allow it. You can withdraw your permission at any time in Settings > AI Analysis.
 - **RevenueCat** manages subscriptions.
 - **Google Firebase** provides optional sign-in and anonymous app analytics.
 - **Meta (Facebook SDK)**, **AppsFlyer** and **Google Ads** (through Firebase) measure the results of our advertising. They receive app events, including purchases, and device or advertising identifiers.
 - **Open Food Facts** receives scanned barcodes.
+
+Each of these providers is required to protect your information with the same or equal protection as this policy, and may use it only to provide its service to the app.
 
 We may also disclose information when the law requires it.
 
