@@ -1,6 +1,6 @@
 # Privacy Policy for SnapKeto
 
-Last updated: 29 November 2026
+Last updated: 8 December 2026
 
 This policy covers the SnapKeto app on iOS ("the app"). It explains what information the app collects, how it is used and shared, how long it is kept, and how you can delete it.
 
@@ -34,13 +34,17 @@ We use your information to:
 
 We do not sell your personal information. We share it only with these service providers, and only for the purposes below:
 
-- **OpenAI** analyses meal photos, descriptions, voice recordings and coach questions. To personalise the answers, your profile (age, sex, height, weight, goal and net carb limit) and a summary of your recent logs are sent with coach questions.
+- **OpenAI** (OpenAI, L.L.C., a third-party AI service) analyses meal photos, meal descriptions, your corrections to a meal, voice recordings and coach questions, and writes the short summary of a logged day. To personalise coach answers, your profile (age, sex, height, weight, goal weight, activity level, net carb limit, keto experience, aims and foods you avoid) and your recent meals, weigh-ins and water intake are sent with coach questions. Day summaries send that day's meals and your calorie goal and net carb limit. The data passes through SnapKeto's server, which forwards it to OpenAI and does not store it. Your name, email address and Apple Health permissions are not sent.
 - **RevenueCat** manages subscriptions.
 - **Google Firebase** provides optional sign-in, app verification and anonymous app analytics.
 - **AppsFlyer** and **Google Ads** (through Firebase) measure the results of our advertising. They receive app events, including purchases, and device or advertising identifiers.
 - **Open Food Facts** receives scanned barcodes.
 
 We may also disclose information when the law requires it.
+
+**Your permission for AI features.** Before anything is sent to OpenAI for the first time, the app shows what will be sent and to whom, and asks for your permission. If you don't allow it, nothing is sent and the AI features (photo and text analysis, voice input, Coach and day summaries) are unavailable; logging by barcode, from favourites or by hand still works. You can give or withdraw this permission at any time in Settings > AI Data Sharing.
+
+**Equal protection.** OpenAI processes this data under its API data processing terms, which give it the same or equal protection as this policy: it uses the data only to answer the app's request, does not use it to train its models, and does not sell it. See [OpenAI's privacy policy](https://openai.com/policies/privacy-policy/). Our other service providers likewise process data only on our behalf and under their own privacy and data protection terms.
 
 ## 4. Where your data is stored
 
