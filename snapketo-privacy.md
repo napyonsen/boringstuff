@@ -1,18 +1,18 @@
 # Privacy Policy for SnapKeto
 
-Last updated: 8 December 2026
+Last updated: 11 December 2026
 
 This policy covers the SnapKeto app on iOS ("the app"). It explains what information the app collects, how it is used and shared, how long it is kept, and how you can delete it.
 
 ## 1. Information we collect
 
-**Information you enter.** Your profile (age, sex, height, weight, activity level, goal, daily net carb limit and any foods you avoid), the meals you log, water intake, weigh-ins and favourites.
+**Information you enter.** Your profile (age, sex, height, weight, activity level, goal, daily net carb limit and any foods you avoid), the meals you log, water intake, weigh-ins, body composition readings and favourites.
 
-**Photos, descriptions and voice.** When you log a meal by photo, text or voice, that photo, text or recording is sent for analysis. Barcodes are looked up in the public Open Food Facts database.
+**Photos, descriptions and voice.** When you log a meal by photo, text or voice, or photograph a body composition scale printout, that photo, text or recording is sent for analysis. Barcodes are looked up in the public Open Food Facts database.
 
 **Coach questions.** The questions you ask the AI coach.
 
-**Health data.** With your permission, the app reads active energy burned, height, weight, date of birth and sex from Apple Health. It does not write anything to Apple Health. Health data is used only to show your progress and calculate your daily goals. It is never used for advertising or sold.
+**Health data.** With your permission, the app reads active energy burned, height, weight, date of birth and sex from Apple Health. When you save a scale printout, it writes the weight, height, body fat, lean body mass and BMI on it to Apple Health, if you allow that. Health data is used only to show your progress and calculate your daily goals. It is never used for advertising or sold.
 
 **Account information.** Signing in is optional. If you sign in with Apple or Google, we receive your name, email address and an account user ID.
 
@@ -34,7 +34,7 @@ We use your information to:
 
 We do not sell your personal information. We share it only with these service providers, and only for the purposes below:
 
-- **OpenAI** (OpenAI, L.L.C., a third-party AI service) analyses meal photos, meal descriptions, your corrections to a meal, voice recordings and coach questions, and writes the short summary of a logged day. To personalise coach answers, your profile (age, sex, height, weight, goal weight, activity level, net carb limit, keto experience, aims and foods you avoid) and your recent meals, weigh-ins and water intake are sent with coach questions. Day summaries send that day's meals and your calorie goal and net carb limit. The data passes through SnapKeto's server, which forwards it to OpenAI and does not store it. Your name, email address and Apple Health permissions are not sent.
+- **OpenAI** (OpenAI, L.L.C., a third-party AI service) analyses meal photos, photos of scale printouts, meal descriptions, your corrections to a meal, voice recordings and coach questions, and writes the short summary of a logged day. To personalise coach answers, your profile (age, sex, height, weight, goal weight, activity level, net carb limit, keto experience, aims and foods you avoid) and your recent meals, weigh-ins and water intake are sent with coach questions. Day summaries send that day's meals and your calorie goal and net carb limit. The data passes through SnapKeto's server, which forwards it to OpenAI and does not store it. Your name, email address and Apple Health permissions are not sent.
 - **RevenueCat** manages subscriptions.
 - **Google Firebase** provides optional sign-in, app verification and anonymous app analytics.
 - **AppsFlyer** and **Google Ads** (through Firebase) measure the results of our advertising. They receive app events, including purchases, and device or advertising identifiers.
