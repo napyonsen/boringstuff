@@ -1,42 +1,41 @@
-# Welcome To SnapCalori Diet Support Page
+# SnapCal support for iPhone and iPad
 
-Welcome to the support page for [Your App Name]. We are here to help you with any issues you might encounter while using our app. Below, you'll find different ways to get support and resources that might answer your questions.
+[SnapCal on the App Store](https://apps.apple.com/app/id6473696929) may appear as **PhotoCalorie** on your Home Screen. Both names refer to the same app.
 
-## Frequently Asked Questions (FAQ)
+**Need help?** Email [napyonsen@gmail.com](mailto:napyonsen@gmail.com) or open **Today**, tap the profile icon to open **Settings**, then choose **Send Feedback**.
 
-Before reaching out, please check our [FAQ page](link-to-your-faq). This page answers the most common questions users have about [Your App Name].
+For a bug report, include your device model, iOS or iPadOS version, what you tried, and what happened. Please leave out passwords, verification codes, payment details and personal health information. If you attach a screenshot, hide any private details first.
 
-## Contact Support
+## Meals and daily goals
 
-If you didn't find the answer in our FAQ, don't worry! You can contact us directly:
+### How do I correct a meal?
 
-- **Email Support**: Send us an email at [napyonsen@gmail.com](mailto:napyonsen@gmail.com). We aim to respond within 24-48 hours.
-- **Community Forum**: Visit our [community forum](link-to-your-forum) to discuss with other users and find answers to common problems.
+Photo estimates can miss an ingredient or get a portion size wrong. Open the meal from **Today**, tap **Edit**, make your changes and tap **Save**. You can also use **Fix with AI** to describe a correction, such as “I ate half the rice.” Check the result before saving.
 
-## Reporting Bugs or Issues
+### How do I change my calorie goal?
 
-If you encounter a bug or an issue, please report it so we can fix it in future updates:
+Open **Settings → Daily Calorie Goal**, enter your target and tap **Save**. To switch back, open the same screen and tap **Use calculated goal**.
 
-1. **GitHub Issues**: Open an issue in our GitHub repository [here](link-to-your-github-issues). Please provide detailed information about the issue, including steps to reproduce it, screenshots, and your device information.
-2. **In-App Reporting**: Use the report feature within [Your App Name] to send us a direct bug report.
+### Why isn't photo analysis working?
 
-## Feature Requests
+Check your internet connection. If the camera won't open, check camera access for PhotoCalorie in your device settings. If the app asks for permission to analyze a meal, review **Settings → AI Analysis** in the app. You can turn this permission off at any time. See the [privacy policy](https://github.com/napyonsen/boringstuff/blob/main/photocalorie.md) for details about what is shared with OpenAI.
 
-Got an idea for improving [Your App Name]? We'd love to hear it! Please submit your feature requests through:
+## Premium and billing
 
-- **GitHub Issues**: Create a new issue in our GitHub repository [here](link-to-your-github-issues) with the tag 'feature request'.
-- **Feedback Form**: Fill out our [feedback form](link-to-your-feedback-form) to share your suggestions.
+### I paid for Premium but the app asks me to subscribe again. What should I do?
 
-## Stay Updated
+Make sure you're using the Apple Account that made the purchase. Open the app and tap **Settings → Restore Purchases**. If Premium is still missing, check whether the subscription is active under **Settings → your name → Subscriptions** on your device. If it is active, email us with the message you saw when restoring.
 
-Keep up with the latest updates, releases, and news about [Your App Name]:
+### How do I cancel a trial or subscription?
 
-- **Release Notes**: Check our [release notes](link-to-release-notes) for details on the latest updates.
-- **Social Media**: Follow us on [Twitter](Twitter-link), [Facebook](Facebook-link), etc., for the latest news and updates.
+Open **Settings → Manage Subscription** in the app if that option is visible. You can also open **Settings** on your iPhone or iPad, tap **your name → Subscriptions**, select the app and choose the cancellation option. Deleting the app or your SnapCal account does not cancel an Apple subscription.
 
-## Additional Resources
+[Apple’s cancellation instructions](https://support.apple.com/en-us/118428) · [Request a refund from Apple](https://support.apple.com/en-us/118223)
 
-- **User Guides**: Access detailed user guides [here](link-to-user-guides).
-- **Developer Documentation**: For those interested in the technical details or API, visit our [developer documentation](link-to-developer-docs).
+## Account and privacy
 
-Thank you for using [Your App Name]. We are committed to providing you with the best experience possible.
+### How do I delete my sign-in account?
+
+If you're signed in, open **Settings** in the app. Under **Account**, tap **Delete Account**, confirm and sign in again if prompted. This removes your sign-in account. Your meal history stays on your device and in iCloud. If you need help removing stored data or can no longer access the app, email [napyonsen@gmail.com](mailto:napyonsen@gmail.com).
+
+For Android, see the [SnapCal account deletion instructions for Android](https://github.com/napyonsen/boringstuff/blob/main/snapcal-delete-account.md).
